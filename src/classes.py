@@ -6,7 +6,9 @@ class Product:
     price: float
     quantity: int
 
-    def __init__(self, name: str, description: str, price: float, quantity: int) -> None:
+    def __init__(
+        self, name: str, description: str, price: float, quantity: int
+    ) -> None:
         """Метод для инициализации экземпляра класса. Задаются значения атрибутам экземпляра"""
         self.name = name
         self.description = description
