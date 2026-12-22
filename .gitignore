@@ -94,3 +94,8 @@ dmypy.json
 .pyre/
 
 .idea/
+
+data/
+
+!htmlcov/
+!htmlcov/index.html
