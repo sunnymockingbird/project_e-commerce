@@ -6,7 +6,7 @@ class Product:
     price: float
     quantity: int
 
-    def __init__(self, name, description, price, quantity):
+    def __init__(self, name: str, description: str, price: float, quantity: int) -> None:
         """Метод для инициализации экземпляра класса. Задаются значения атрибутам экземпляра"""
         self.name = name
         self.description = description
@@ -19,15 +19,15 @@ class Category:
 
     name: str
     description: str
-    products: list
-    categories_counter = 0
-    products_counter = 0
+    products: list[Product]
+    category_count = 0
+    product_count = 0
 
-    def __init__(self, name, description, products):
+    def __init__(self, name: str, description: str, products: list[Product]) -> None:
         """Метод для инициализации экземпляра класса. Задаются значения атрибутам экземпляра"""
         self.name = name
         self.description = description
         self.products = products
 
-        Category.categories_counter += 1
-        Category.products_counter += len(products)
+        Category.category_count += 1
+        Category.product_count += len(products)
