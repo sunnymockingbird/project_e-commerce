@@ -28,6 +28,7 @@ def test_read_file(file_name: str, mock_data: str, expected_data: list[dict]) ->
         ("any_path.csv", ""),  # Файл другого формата
         ("any_path.json", "[]"),  # Пустой список
         ("any_path.json", "не json текст"),  # Битый JSON
+        ("any_path.json", '{"a": 1}') #Не список, а словарь
     ],
 )
 def test_read_file_empty_list(file_name: str, invalid_content: str) -> None:
